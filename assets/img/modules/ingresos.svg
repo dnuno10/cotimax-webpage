@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Cotimax - Módulo de Ingresos">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7F9FC" />
+      <stop offset="1" stop-color="#EEF4FF" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#16A34A" />
+      <stop offset="1" stop-color="#1E5BB8" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <circle cx="250" cy="520" r="280" fill="#16A34A" opacity="0.08" />
+  <circle cx="1020" cy="120" r="220" fill="#1E5BB8" opacity="0.08" />
+
+  <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial" fill="#1F2937">
+    <text x="72" y="92" font-weight="900" font-size="34" letter-spacing="-0.02em">Cotimax</text>
+    <rect x="72" y="115" width="140" height="10" rx="5" fill="url(#accent)" />
+
+    <text x="72" y="182" font-weight="950" font-size="48" letter-spacing="-0.03em">Ingresos</text>
+    <text x="72" y="228" font-weight="650" font-size="20" fill="#6B7280">
+      Registro de ventas con método de pago, referencias y trazabilidad con cotizaciones.
+    </text>
+
+    <g transform="translate(72 278)">
+      <rect width="1056" height="280" rx="18" fill="#FFFFFF" stroke="#E6EAF0" />
+
+      <g transform="translate(36 34)">
+        <rect width="86" height="86" rx="18" fill="#16A34A" opacity="0.12" />
+        <g transform="translate(20 24)" fill="none" stroke="#16A34A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8 34h44" />
+          <path d="M30 12v44" />
+          <path d="M44 20l-14-14-14 14" />
+        </g>
+
+        <g transform="translate(116 6)">
+          <text x="0" y="22" font-weight="900" font-size="22">Entradas de dinero con contexto</text>
+          <g fill="#6B7280" font-size="16" font-weight="650">
+            <text x="0" y="54">• Título, categoría y cliente</text>
+            <text x="0" y="80">• Método de pago</text>
+            <text x="0" y="106">• Referencias y notas</text>
+            <text x="0" y="132">• Recurrentes (si aplica)</text>
+          </g>
+        </g>
+      </g>
+
+      <g transform="translate(640 46)">
+        <rect width="380" height="216" rx="14" fill="#F7F9FC" stroke="#E6EAF0" />
+        <rect x="18" y="18" width="160" height="16" rx="8" fill="#1F2937" opacity="0.12" />
+        <g fill="#1F2937" opacity="0.10">
+          <rect x="18" y="56" width="344" height="16" rx="8" />
+          <rect x="18" y="86" width="300" height="16" rx="8" />
+          <rect x="18" y="116" width="334" height="16" rx="8" />
+          <rect x="18" y="146" width="280" height="16" rx="8" />
+          <rect x="18" y="176" width="318" height="16" rx="8" />
+        </g>
+        <rect x="18" y="206" width="170" height="10" rx="5" fill="#16A34A" opacity="0.35" />
+      </g>
+    </g>
+  </g>
+</svg>
+

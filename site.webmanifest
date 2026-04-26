@@ -1,0 +1,16 @@
+{
+  "name": "Cotimax",
+  "short_name": "Cotimax",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F9FC",
+  "theme_color": "#1E5BB8",
+  "icons": [
+    {
+      "src": "/assets/img/favicon.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

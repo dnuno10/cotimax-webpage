@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Cotimax">
+  <rect width="128" height="128" rx="28" fill="#1E5BB8"/>
+  <path d="M36 74c8 10 18 16 30 16 20 0 34-16 34-36 0-2 0-4-.4-6" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+  <path d="M30 54c8-10 18-16 30-16 12 0 22 6 30 16" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity=".9"/>
+  <circle cx="42" cy="54" r="6" fill="#ffffff" opacity=".95"/>
+  <circle cx="86" cy="54" r="6" fill="#ffffff" opacity=".95"/>
+</svg>
+

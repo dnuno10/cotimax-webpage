@@ -234,6 +234,59 @@ h3 {
   border: 1px solid var(--line);
 }
 
+
+.hero-visual-img {
+  width: min(100%, 560px);
+  justify-self: end;
+  border-radius: 22px;
+  border: 1px solid var(--line);
+  background: var(--soft);
+  display: block;
+}
+
+.carousel {
+  width: 100%;
+}
+.carousel-frame {
+  position: relative;
+  width: 100%;
+  border-radius: 22px;
+  border: 1px solid var(--line);
+  background: #ffffff;
+  overflow: hidden;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.carousel-slide {
+  display: none;
+  width: 100%;
+  height: auto;
+  max-height: 760px;
+  object-fit: contain;
+}
+.carousel-slide.is-active {
+  display: block;
+}
+.carousel-dots {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 12px;
+}
+.carousel-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  border: 0;
+  background: #cfd6e3;
+  cursor: pointer;
+}
+.carousel-dot.is-active {
+  background: var(--blue);
+}
+
 .section { padding: 92px 0; border-top: 1px solid var(--line); }
 .section-soft { background: #fbfcff; }
 .two-col {
@@ -568,7 +621,7 @@ h3 {
     grid-template-columns: 1fr;
     gap: 44px;
   }
-  .hero-visual, .split-image, .screen-frame { justify-self: start; }
+  .hero-visual, .hero-visual-img, .split-image, .screen-frame { justify-self: start; }
   .feature-grid, .audience-grid, .price-grid { grid-template-columns: repeat(2, 1fr); }
   .final-actions { flex-wrap: wrap; }
 }

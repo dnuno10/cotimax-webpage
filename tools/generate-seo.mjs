@@ -268,7 +268,7 @@ const files = [
   'index.html',
   'precio.html',
   'como-funciona.html',
-  'productos/index.html',
+  'productos/productos.html',
   'productos/clientes.html',
   'productos/proveedores.html',
   'productos/productos-servicios.html',
@@ -282,4 +282,3 @@ const files = [
 
 for (const f of files) updateFile(f);
 console.log('SEO blobs generated:', files.length);
-

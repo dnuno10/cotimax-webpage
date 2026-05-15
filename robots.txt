@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cotimax.com/sitemap.xml
+Sitemap: https://www.cotimax.com/sitemap.xml
 

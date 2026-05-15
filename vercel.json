@@ -5,8 +5,7 @@
     { "source": "/", "destination": "/index.html" },
     { "source": "/precio", "destination": "/precio.html" },
     { "source": "/como-funciona", "destination": "/como-funciona.html" },
-    { "source": "/productos", "destination": "/productos/index.html" },
+    { "source": "/productos", "destination": "/productos/productos.html" },
     { "source": "/productos/:slug", "destination": "/productos/:slug.html" }
   ]
 }
-
